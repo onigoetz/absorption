@@ -1221,9 +1221,9 @@ __metadata:
   linkType: hard
 
 "yargs-parser@npm:^22.0.0":
-  version: 22.0.0
-  resolution: "yargs-parser@npm:22.0.0"
-  checksum: 10c0/cb7ef81759c4271cb1d96b9351dbbc9a9ce35d3e1122d2b739bf6c432603824fa02c67cc12dcef6ea80283379d63495686e8f41cc7b06c6576e792aba4d33e1c
+  version: 22.0.1
+  resolution: "yargs-parser@npm:22.0.1"
+  checksum: 10c0/50a2dda8c9ed3446eb21b9a59089c86770382ada8854feab65d8ff02b1d1681fa0dacff4b010d2f46457218f8534b748acbfada1928541e63acebba69aff14a0
   languageName: node
   linkType: hard
 

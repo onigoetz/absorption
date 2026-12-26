@@ -5,20 +5,20 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@biomejs/biome@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/biome@npm:2.6.11"
+"@biomejs/biome@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/biome@npm:2.6.12"
   dependencies:
-    "@biomejs/cli-android-arm64": "npm:2.6.11"
-    "@biomejs/cli-android-x64": "npm:2.6.11"
-    "@biomejs/cli-darwin-arm64": "npm:2.6.11"
-    "@biomejs/cli-darwin-x64": "npm:2.6.11"
-    "@biomejs/cli-linux-arm64": "npm:2.6.11"
-    "@biomejs/cli-linux-arm64-musl": "npm:2.6.11"
-    "@biomejs/cli-linux-x64": "npm:2.6.11"
-    "@biomejs/cli-linux-x64-musl": "npm:2.6.11"
-    "@biomejs/cli-win32-arm64": "npm:2.6.11"
-    "@biomejs/cli-win32-x64": "npm:2.6.11"
+    "@biomejs/cli-android-arm64": "npm:2.6.12"
+    "@biomejs/cli-android-x64": "npm:2.6.12"
+    "@biomejs/cli-darwin-arm64": "npm:2.6.12"
+    "@biomejs/cli-darwin-x64": "npm:2.6.12"
+    "@biomejs/cli-linux-arm64": "npm:2.6.12"
+    "@biomejs/cli-linux-arm64-musl": "npm:2.6.12"
+    "@biomejs/cli-linux-x64": "npm:2.6.12"
+    "@biomejs/cli-linux-x64-musl": "npm:2.6.12"
+    "@biomejs/cli-win32-arm64": "npm:2.6.12"
+    "@biomejs/cli-win32-x64": "npm:2.6.12"
   dependenciesMeta:
     "@biomejs/cli-android-arm64":
       optional: true
@@ -42,87 +42,87 @@ __metadata:
       optional: true
   bin:
     biome: bin/biome
-  checksum: 10c0/46388f83afe07d91bfd4e5c83e21bc3c44bc2294d3e09b5b83d67877ed4a2f7ebb67220c8bacb17f56ec2dabdb1bd2baf5a141040b306dcc14486c6921d41168
+  checksum: 10c0/e291645f48265ca0d35732cc1a2398caeb32c65d50325936eb9865320319bcd9d57260929cbaa491950e15c5cd49724c92709f88842148831e07286a30fe54c2
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-android-arm64@npm:2.6.11"
+"@biomejs/cli-android-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-android-arm64@npm:2.6.12"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-android-x64@npm:2.6.11"
+"@biomejs/cli-android-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-android-x64@npm:2.6.12"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.11"
+"@biomejs/cli-darwin-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.12"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-darwin-x64@npm:2.6.11"
+"@biomejs/cli-darwin-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-darwin-x64@npm:2.6.12"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64-musl@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.11"
+"@biomejs/cli-linux-arm64-musl@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.12"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-arm64@npm:2.6.11"
+"@biomejs/cli-linux-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-arm64@npm:2.6.12"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64-musl@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.11"
+"@biomejs/cli-linux-x64-musl@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.12"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-x64@npm:2.6.11"
+"@biomejs/cli-linux-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-x64@npm:2.6.12"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-win32-arm64@npm:2.6.11"
+"@biomejs/cli-win32-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-win32-arm64@npm:2.6.12"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-win32-x64@npm:2.6.11"
+"@biomejs/cli-win32-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-win32-x64@npm:2.6.12"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@cacheable/utils@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@cacheable/utils@npm:2.5.0"
+"@cacheable/utils@npm:^2.5.2":
+  version: 2.5.2
+  resolution: "@cacheable/utils@npm:2.5.2"
   dependencies:
-    hashery: "npm:^1.5.1"
+    hashery: "npm:^3.0.2"
     keyv: "npm:^5.6.0"
-  checksum: 10c0/99e901accd71eeb0bce91484d6c66d7ef2c731b541561eb5dc9ea7fed78bdc0b65e5dd2a80edde50191143bcfc5f238fc4742475b32e82d43b43eea224038e35
+  checksum: 10c0/dcf48ad7f70a2528590d97ae60f1137c2023df27cee1d079cc8bfc1127b7338a38dc01b9a722696c6e876697a1cbc664bc8c2a8ef07402494a01b92f32bc9f06
   languageName: node
   linkType: hard
 
@@ -471,7 +471,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "absorption@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:2.6.11"
+    "@biomejs/biome": "npm:2.6.12"
     "@rstest/core": "npm:^0.12.0"
     "@rstest/coverage-istanbul": "npm:^0.12.0"
     cache-manager: "npm:^7.0.0"
@@ -566,12 +566,12 @@ __metadata:
   linkType: hard
 
 "cache-manager@npm:^7.0.0":
-  version: 7.2.9
-  resolution: "cache-manager@npm:7.2.9"
+  version: 7.2.12
+  resolution: "cache-manager@npm:7.2.12"
   dependencies:
-    "@cacheable/utils": "npm:^2.5.0"
+    "@cacheable/utils": "npm:^2.5.2"
     keyv: "npm:^5.6.0"
-  checksum: 10c0/b4146edb102c7f49f9eb804c48ffb370405594e36f3e391093c35f5589b25fcd51cb33291589e453882745b60d669f7be21411c86864746d74ef9287ef238af8
+  checksum: 10c0/9941a8166a8b6e3fda91a1c7209fe6584f0fa3d11487ac1376271a9cc5816ad495546c84f6849895cbbb355599e5151ae626bc0e347e04085a9ab8b04cade2d2
   languageName: node
   linkType: hard
 
@@ -773,19 +773,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hashery@npm:^1.5.1":
-  version: 1.5.1
-  resolution: "hashery@npm:1.5.1"
+"hashery@npm:^3.0.2":
+  version: 3.0.6
+  resolution: "hashery@npm:3.0.6"
   dependencies:
-    hookified: "npm:^1.15.0"
-  checksum: 10c0/ab4225b655a7b0d05df99b1a59d5b3a51fe433f82422ca25e6f3f4c4ddd30adb49ebd38e0047ef9bded93319c1e9fc857e16aa382e554929c871cb77d39fc463
+    hookified: "npm:^3.1.0"
+  checksum: 10c0/4637561ed87ebbe9291252a539981816da985ca680209de237c04b68ffbdfc23f85a8835ad90169f0a62305c79350afae52ea325b66b6dbe214329109d498fbb
   languageName: node
   linkType: hard
 
-"hookified@npm:^1.15.0":
-  version: 1.15.1
-  resolution: "hookified@npm:1.15.1"
-  checksum: 10c0/6b691374fa97ae57169fb29f90e723499fda5e85494654fbe55c4768b3ccbf3e14c0adc8d0f365f32c503b60d7c06f907781f5966c03d41c423575eb5e16860c
+"hookified@npm:^3.1.0":
+  version: 3.3.1
+  resolution: "hookified@npm:3.3.1"
+  checksum: 10c0/47d449a332b207b77736bb77cf2a343cc0c075196f975e8c31d564098dea08808cde37dc39e427364e5446cf5fc0bddec6707309ebf040e5cb401aeb972193f3
   languageName: node
   linkType: hard
 
@@ -1159,14 +1159,14 @@ __metadata:
   linkType: hard
 
 "table@npm:^6.0.0":
-  version: 6.10.2
-  resolution: "table@npm:6.10.2"
+  version: 6.10.4
+  resolution: "table@npm:6.10.4"
   dependencies:
     ajv: "npm:^8.0.1"
     slice-ansi: "npm:^4.0.0"
     string-width: "npm:^4.2.3"
     strip-ansi: "npm:^6.0.1"
-  checksum: 10c0/f06a7cad4099357ab2a2c229a20815226927bb85c7cb4435c79ca38765abf6b4797bff1d252d1d56b85c988ebb259a40e44b4455c4fcc01bb40af0510483a318
+  checksum: 10c0/6b98f7485fc7d09e16c65da12b9218426f17d755bab8bf618168a33e73c3e0c832ec8d6a2386d1a5c3e438dc09a7172d6ec5e93f6230bebff90c5372e30ab07f
   languageName: node
   linkType: hard
 
